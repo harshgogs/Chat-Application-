@@ -1,0 +1,15 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Noto+Serif+Hentaigana:wght@200..900&family=Poppins:ital,wght@0,400;0,700;1,400;1,500&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+}
+::-webkit-scrollbar{
+  display: none;
+}
+img.dot{
+  width: 15px !important;
+}
